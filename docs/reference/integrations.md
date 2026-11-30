@@ -2,7 +2,7 @@
 
 See [Integrations](https://charmhub.io/http-proxy-configurator/integrations).
 
-### `http-proxy`
+## `http-proxy`
 
 _Interface_: `http_proxy`
 _Supported charms_: [Squid Forward Proxy](https://charmhub.io/squid-forward-proxy), [HTTP proxy policy](https://charmhub.io/http-proxy-policy)
@@ -14,7 +14,7 @@ Example integration command:
 juju integrate http-proxy-configurator:http-proxy squid-forward-proxy
 ```
 
-### `delegate-http-proxy`
+## `delegate-http-proxy`
 
 _Interface_: `http_proxy`
 _Supported charms_: All 12 factor charms. For example, the [Hockeypuck charm](https://charmhub.io/hockeypuck-k8s).
