@@ -56,11 +56,11 @@ html_context = {
     "product_page": "charmhub.io/http-proxy-configurator",
 
     # Your Discourse instance URL
-    "discourse": "",
+    "discourse": "https://discourse.charmhub.io",
     # Your Mattermost channel URL
     "mattermost": "",
     # Your Matrix channel URL
-    "matrix": "",
+    "matrix": "https://matrix.to/#/#charmhub-charmdev:ubuntu.com",
     # Your documentation GitHub repository URL If set, links for viewing the
     # documentation source files and creating GitHub issues are added at the bottom of
     # each page.
