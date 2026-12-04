@@ -1,0 +1,27 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: 2e97e2d
+_src_path: gh:canonical/platform-engineering-documentation-files.git
+author: Canonical Ltd.
+discourse: https://discourse.charmhub.io
+display_contributors: false
+docs_host: canonical.com
+github_url: https://github.com/canonical/http-proxy-operators
+html_favicon: ''
+license_name: Apache-2.0
+license_url: https://github.com/canonical/http-proxy-operators/blob/main/LICENSE
+linkcheck_timeout: 30
+llms_txt_description: Documentation for the HTTP proxy operators, a collection of
+    operators related to HTTP proxies, including offering HTTP proxy services and
+    managing HTTP proxy integration with Juju charms.
+matrix: https://matrix.to/#/#charmhub-charmdev:ubuntu.com
+mattermost: ''
+new_domain: ''
+ogp_image: https://assets.ubuntu.com/v1/cc828679-docs_illustration.svg
+old_domain: ''
+product_page: charmhub.io/http-proxy-configurator
+product_tag: ''
+project: HTTP proxy operators
+repo_default_branch: main
+repo_folder: /docs/
+rtd_slug: juju/docs/http-proxy-charms
+source_edit_link: https://github.com/canonical/http-proxy-operators

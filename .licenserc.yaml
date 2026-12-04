@@ -28,4 +28,7 @@ header:
     - 'http-proxy-policy/policy/migrations/**'
     - 'http-proxy-policy/templates/**'
     - '**/MAJOR_VERSION'
+    - '.copier-answers.yml'
+    - '.readthedocs.yaml'
+    - 'docs/**'
   comment: on-failure

@@ -64,18 +64,11 @@ constructive feedback.
 Thinking about using the HTTP proxy operators for your next project?
 [Get in touch](https://matrix.to/#/#charmhub-charmdev:ubuntu.com)!
 
-## Contents
+```{toctree}
+:hidden:
 
-1. Explanation
-   1. [Modes](explanation/modes.md)
-   2. [Security](explanation/security.md)
-2. How-to guides
-   1. [Upgrade](how-to/upgrade.md)
-3. Reference
-   1. [Actions](reference/actions.md)
-   2. [Charm architecture](reference/charm-architecture.md)
-   3. [Configurations](reference/configurations.md)
-   4. [External access](reference/external_access.md)
-   5. [Integrations](reference/integrations.md)
-4. Tutorial
-   1. [Getting started](tutorial/getting-started.md)
+Tutorial <tutorial/index>
+How-to guides <how-to/index>
+Reference <reference/index>
+Explanation <explanation/index>
+```
