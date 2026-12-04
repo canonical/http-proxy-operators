@@ -66,7 +66,6 @@ Thinking about using the HTTP proxy operators for your next project?
 
 ```{toctree}
 :hidden:
-:maxdepth: 2
 
 Tutorial <tutorial/index>
 How-to guides <how-to/index>
