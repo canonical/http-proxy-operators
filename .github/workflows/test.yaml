@@ -48,10 +48,10 @@ jobs:
     name: HTTP Proxy Policy Tests
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v6.0.2
-    - uses: actions/setup-python@v6
+    - uses: actions/checkout@v7.0.1
+    - uses: actions/setup-python@v7
       with:
-        python-version: '3.12'
+        python-version: '3.15'
     - working-directory: ./http-proxy-policy
       run: |
         pip install -r requirements.txt
@@ -60,7 +60,7 @@ jobs:
     name: Build Snap
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v6
+    - uses: actions/checkout@v7
 
     - name: Change directory
       run: |
@@ -75,7 +75,7 @@ jobs:
       id: snapcraft-build
       uses: snapcore/action-build@v1
 
-    - uses: actions/upload-artifact@v6
+    - uses: actions/upload-artifact@v7
       with:
         name: charmed-http-proxy-policy-snap
         path: "*.snap"

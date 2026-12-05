@@ -18,7 +18,7 @@ on:
 
 jobs:
   http-proxy-configurator-terraform:
-    uses: canonical/operator-workflows/.github/workflows/terraform_modules_release.yaml@1be2f1c4d3f3852a02b9e31582960ee4323f93e5  # main
+    uses: canonical/operator-workflows/.github/workflows/terraform_modules_release.yaml@0c5bdfa9b3e4679bffb4b837d35585c1b695b266  # main
     permissions:
       contents: write
     with:
@@ -27,7 +27,7 @@ jobs:
   http-proxy-policy-terraform:
     needs: http-proxy-configurator-terraform
     if: ${{ !cancelled() }}
-    uses: canonical/operator-workflows/.github/workflows/terraform_modules_release.yaml@1be2f1c4d3f3852a02b9e31582960ee4323f93e5  # main
+    uses: canonical/operator-workflows/.github/workflows/terraform_modules_release.yaml@0c5bdfa9b3e4679bffb4b837d35585c1b695b266  # main
     permissions:
       contents: write
     with:
@@ -36,7 +36,7 @@ jobs:
   squid-forward-proxy-terraform:
     needs: http-proxy-policy-terraform
     if: ${{ !cancelled() }}
-    uses: canonical/operator-workflows/.github/workflows/terraform_modules_release.yaml@1be2f1c4d3f3852a02b9e31582960ee4323f93e5  # main
+    uses: canonical/operator-workflows/.github/workflows/terraform_modules_release.yaml@0c5bdfa9b3e4679bffb4b837d35585c1b695b266  # main
     permissions:
       contents: write
     with:
