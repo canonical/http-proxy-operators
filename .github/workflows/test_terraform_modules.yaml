@@ -12,7 +12,7 @@ on:
 
 jobs:
   terraform-tests-lxd:
-    uses: canonical/operator-workflows/.github/workflows/terraform_modules_test.yaml@0c5bdfa9b3e4679bffb4b837d35585c1b695b266  # main
+    uses: canonical/operator-workflows/.github/workflows/terraform_modules_test.yaml@aac08ac1e40dfd4f7e22e0c3bbbab1b278f46986  # main
     secrets: inherit
     with:
       k8s-controller: false
