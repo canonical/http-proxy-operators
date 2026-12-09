@@ -265,6 +265,8 @@ def test_invalid_requests(mock_policy):
                 [EXAMPLE_RAW_REQUESTS[0]],
             )
         },
+        # The requirer's implicit source IP is its unit's private-address.
+        remote_units_data={0: {"private-address": "192.0.2.0"}},
     )
     relation2 = ops.testing.Relation(endpoint="http-proxy", remote_app_data={"requests": "{}"})
     relation3 = ops.testing.Relation(

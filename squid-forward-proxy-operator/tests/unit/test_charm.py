@@ -38,6 +38,8 @@ def test_squid_charm_basic(mock_squid):
                 ]
             )
         },
+        # The requirer's implicit source IP is its unit's private-address.
+        remote_units_data={0: {"private-address": "192.0.2.0"}},
     )
     state_in = ops.testing.State(
         leader=True,
